@@ -1,5 +1,5 @@
 ---
-name: skill-nnmodel
+name: nnmodel
 description: Recommend a model and reasoning effort before development tasks, verify user-reported model switches, and flag when task complexity, risk, or observable token usage warrants a change. Use for model selection and ongoing development workflows where the user wants proactive model guidance.
 ---
 

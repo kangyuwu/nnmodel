@@ -1,4 +1,4 @@
-# skill-nnmodel
+# nnmodel
 
 適用於使用 ChatGPT Work 或 Codex 進行開發的模型選擇指南。
 
@@ -8,4 +8,4 @@
 
 ## 使用方式
 
-將此儲存庫放入支援 Skills 的環境所使用的技能目錄，保留資料夾名稱 `skill-nnmodel` 和其中的 `SKILL.md`。可使用 `$skill-nnmodel` 明確呼叫，實際自動載入及模型選項依環境而定。
+將此儲存庫放入支援 Skills 的環境所使用的技能目錄，保留資料夾名稱 `nnmodel` 和其中的 `SKILL.md`。可使用 `$nnmodel` 明確呼叫，實際自動載入及模型選項依環境而定。
